@@ -1,0 +1,2 @@
+# Only needed for optional numerical OMEGA-236 replication.
+numpy==2.3.5

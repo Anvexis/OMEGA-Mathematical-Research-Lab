@@ -1,0 +1,11 @@
+test_caltax (test_math.MathTests.test_caltax) ... ok
+test_dimension_bound (test_math.MathTests.test_dimension_bound) ... ok
+test_omega (test_math.MathTests.test_omega) ... ok
+test_quadratic_exact (test_math.MathTests.test_quadratic_exact) ... ok
+test_spectral_family (test_math.MathTests.test_spectral_family) ... ok
+test_tensor (test_math.MathTests.test_tensor) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.643s
+
+OK

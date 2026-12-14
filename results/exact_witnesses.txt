@@ -1,0 +1,11 @@
+OMEGA exact spectra; relative Frobenius error 1%
+m n b tail_mass stable_rank participation_rank R(P) R(Q)
+2 4 1/3 1/6 2 8/3 3 4
+9 11 7/20 3/20 2 8/3 3 11
+50 52 6/17 5/34 2 8/3 3 52
+289 291 41/116 17/116 2 8/3 3 291
+1682 1684 35/99 29/198 2 8/3 3 1683
+9801 9803 239/676 99/676 2 8/3 3 9797
+ACT exact two-step witness; p=43
+(0, 1, 2, 3) variance 308/1849 expected 6897/1849 exhaustive 6897/1849
+(0, 1, 3, 7) variance 222/1849 expected 6898/1849 exhaustive 6898/1849
